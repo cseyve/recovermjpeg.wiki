@@ -2,6 +2,8 @@
 
 _recovermjpeg_ is a small tool to recovers the images from broken MJPEG movies. Indeed if the index of the images is broken, most of the move players won't be able to read it, nor to convert it. 
 
+![](recovermjpeg/doc/screenshots/recovermjpeg-screenshot.png)
+
 ### Also handy on non-broken files
 
 It can also be used on non-broken movies to extract the original JPEG from the MJPEG encapsulation, so that the separate JPEG files can be batch-processed in photography tools such as Adobe Lightroom, DxO PhotoLab, PhaseOne CaptureOne ... It is handy for improving the quality of a time-lapse with photographers' usual tools, not requiring advanced (and expensive) video tools.
