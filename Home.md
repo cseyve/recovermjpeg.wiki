@@ -2,7 +2,7 @@
 
 _recovermjpeg_ is a small tool to recovers the images from broken MJPEG movies. Indeed if the index of the images is broken, most of the move players won't be able to read it, nor to convert it. 
 
-![](recovermjpeg/doc/screenshots/recovermjpeg-screenshot.png)
+![](https://github.com/cseyve/recovermjpeg/blob/master/doc/screenshots/recovermjpeg-screenshot.png?raw=true)
 
 ### Also handy on non-broken files
 
